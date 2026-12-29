@@ -26,6 +26,7 @@ export function evaluateLowStock(products: Product[]): LowStockReport {
   }
 
   return {
+    
     outOfStock,
     lowStock,
     totalFlagged: outOfStock.length + lowStock.length,
